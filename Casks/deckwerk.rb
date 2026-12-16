@@ -5,8 +5,7 @@ cask "deckwerk" do
   sha256 arm:   "0a4a990b1b88ecbb3af37616a38f1b86e025b9f051e6f29a1f2c1684e33a86f3",
          intel: "0c5608df6d299b4e231af7f0701ad57737905d57a0bca1fa89221aa649bb1816"
 
-  url "https://github.com/vsitzmann/deckwerk/releases/download/v#{version}/deckwerk-#{version}-mac-#{arch}.dmg",
-      verified: "github.com/vsitzmann/deckwerk/"
+  url "https://github.com/vsitzmann/deckwerk/releases/download/v#{version}/deckwerk-#{version}-mac-#{arch}.dmg"
   name "DeckWerk"
   desc "Slide editor for video-heavy talks"
   homepage "https://deckwerk.org"
@@ -21,7 +20,7 @@ cask "deckwerk" do
   # "brew upgrade --greedy" still upgrades it.
   auto_updates true
 
-  depends_on macos: ">= :big_sur"
+  depends_on macos: :big_sur
 
   app "DeckWerk.app"
 
